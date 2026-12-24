@@ -1,0 +1,267 @@
+{
+ "key": "dc477006",
+ "stars": 2506,
+ "contributions": 538,
+ "repos": 9,
+ "followers": 71,
+ "languages": [
+  [
+   "Python",
+   1950054
+  ],
+  [
+   "HTML",
+   1701753
+  ],
+  [
+   "Rust",
+   1453733
+  ],
+  [
+   "JavaScript",
+   999882
+  ],
+  [
+   "CSS",
+   107784
+  ],
+  [
+   "Kotlin",
+   61153
+  ],
+  [
+   "Go",
+   40782
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 9,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 11,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 5,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 24,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 7
+ },
+ "pins": [
+  {
+   "name": "SpiderPanel",
+   "url": "https://github.com/amirh00sain/SpiderPanel",
+   "text": "",
+   "fork": false,
+   "stars": 2318,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "x-vpn",
+   "url": "https://github.com/amirh00sain/x-vpn",
+   "text": "",
+   "fork": false,
+   "stars": 74,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "zed",
+   "url": "https://github.com/amirh00sain/zed",
+   "text": "",
+   "fork": false,
+   "stars": 21,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "xrpanel",
+   "url": "https://github.com/amirh00sain/xrpanel",
+   "text": "با این سایت که گذاشتم میتونین deploy کنید",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "SpiderPanel",
+   "url": "https://github.com/amirh00sain/SpiderPanel",
+   "text": "",
+   "fork": false,
+   "stars": 2318,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "vpn_ui_railway",
+   "url": "https://github.com/amirh00sain/vpn_ui_railway",
+   "text": "",
+   "fork": false,
+   "stars": 85,
+   "language": "Dockerfile",
+   "topics": []
+  },
+  {
+   "name": "x-vpn",
+   "url": "https://github.com/amirh00sain/x-vpn",
+   "text": "",
+   "fork": false,
+   "stars": 74,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "zed",
+   "url": "https://github.com/amirh00sain/zed",
+   "text": "",
+   "fork": false,
+   "stars": 21,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "spiderpanel_zerops",
+   "url": "https://github.com/amirh00sain/spiderpanel_zerops",
+   "text": "",
+   "fork": false,
+   "stars": 8,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "amirh00sain",
+   "url": "https://github.com/amirh00sain/amirh00sain",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "freesub",
+   "url": "https://github.com/amirh00sain/freesub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "lookmv",
+   "url": "https://github.com/amirh00sain/lookmv",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "xrpanel",
+   "url": "https://github.com/amirh00sain/xrpanel",
+   "text": "با این سایت که گذاشتم میتونین deploy کنید",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
