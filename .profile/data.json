@@ -1,9 +1,9 @@
 {
- "key": "62d4de9b",
- "stars": 2522,
+ "key": "598af25d",
+ "stars": 2531,
  "contributions": 545,
  "repos": 9,
- "followers": 72,
+ "followers": 79,
  "languages": [
   [
    "Python",
@@ -162,7 +162,7 @@
    "url": "https://github.com/amirh00sain/x-vpn",
    "text": "",
    "fork": false,
-   "stars": 83,
+   "stars": 91,
    "language": "Rust",
    "topics": []
   },
@@ -196,21 +196,21 @@
    "topics": []
   },
   {
+   "name": "x-vpn",
+   "url": "https://github.com/amirh00sain/x-vpn",
+   "text": "",
+   "fork": false,
+   "stars": 91,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "vpn_ui_railway",
    "url": "https://github.com/amirh00sain/vpn_ui_railway",
    "text": "",
    "fork": false,
    "stars": 85,
    "language": "Dockerfile",
-   "topics": []
-  },
-  {
-   "name": "x-vpn",
-   "url": "https://github.com/amirh00sain/x-vpn",
-   "text": "",
-   "fork": false,
-   "stars": 83,
-   "language": "Rust",
    "topics": []
   },
   {
@@ -236,7 +236,7 @@
    "url": "https://github.com/amirh00sain/amirh00sain",
    "text": "My GitHub profile",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": null,
    "topics": []
   },
