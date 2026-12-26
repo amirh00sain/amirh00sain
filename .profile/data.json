@@ -1,9 +1,9 @@
 {
- "key": "460a3e06",
- "stars": 2545,
+ "key": "5c4690e",
+ "stars": 2550,
  "contributions": 545,
  "repos": 9,
- "followers": 84,
+ "followers": 87,
  "languages": [
   [
    "Python",
@@ -157,7 +157,7 @@
    "url": "https://github.com/amirh00sain/SpiderPanel",
    "text": "",
    "fork": false,
-   "stars": 2324,
+   "stars": 2325,
    "language": "Python",
    "topics": []
   },
@@ -166,7 +166,7 @@
    "url": "https://github.com/amirh00sain/x-vpn",
    "text": "",
    "fork": false,
-   "stars": 103,
+   "stars": 105,
    "language": "Rust",
    "topics": []
   },
@@ -175,7 +175,7 @@
    "url": "https://github.com/amirh00sain/zed",
    "text": "",
    "fork": false,
-   "stars": 23,
+   "stars": 24,
    "language": "Rust",
    "topics": []
   },
@@ -195,7 +195,7 @@
    "url": "https://github.com/amirh00sain/SpiderPanel",
    "text": "",
    "fork": false,
-   "stars": 2324,
+   "stars": 2325,
    "language": "Python",
    "topics": []
   },
@@ -204,7 +204,7 @@
    "url": "https://github.com/amirh00sain/x-vpn",
    "text": "",
    "fork": false,
-   "stars": 103,
+   "stars": 105,
    "language": "Rust",
    "topics": []
   },
@@ -222,7 +222,7 @@
    "url": "https://github.com/amirh00sain/zed",
    "text": "",
    "fork": false,
-   "stars": 23,
+   "stars": 24,
    "language": "Rust",
    "topics": []
   },
@@ -245,21 +245,21 @@
    "topics": []
   },
   {
+   "name": "lookmv",
+   "url": "https://github.com/amirh00sain/lookmv",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "freesub",
    "url": "https://github.com/amirh00sain/freesub",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "lookmv",
-   "url": "https://github.com/amirh00sain/lookmv",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
