@@ -1,11 +1,5 @@
 <div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=3"><img src="assets/hero-light.svg?v=3" alt="Tools for an open internet. VPN clients, proxies, control panels and apps." width="828"></picture>
-
-<a href="https://github.com/amirh00sain?tab=repositories&q=&type=source"><img src="assets/btn-projects.svg" alt="Browse projects"></a>
-
-<br>
-
+  
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-featured-dark.svg?v=3"><img src="assets/h-featured-light.svg?v=3" alt="Featured projects" width="828"></picture>
 
 <a href="https://github.com/amirh00sain/x-vpn"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amirh00sain/amirh00sain/output/newest-dark.svg"><img src="https://raw.githubusercontent.com/amirh00sain/amirh00sain/output/newest-light.svg" alt="x-vpn" width="828"></picture></a>
