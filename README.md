@@ -37,5 +37,3 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=3"><img src="assets/footer-light.svg?v=3" alt="Thanks for stopping by." width="828"></picture>
 
 </div>
-
-<sub>Design and artwork adapted from <a href="https://github.com/yappologistic/yappologistic">yappologistic</a> and <a href="https://github.com/yappologistic/BloodLust">BloodLust</a> (GPL-3.0).</sub>
